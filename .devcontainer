@@ -1,0 +1,17 @@
+{
+    "name": "Haskell Dev Environment",
+    "build": {
+        "dockerfile": "../Dockerfile",
+        "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "haskell.haskell",
+                "justusadam.language-haskell",
+                "mkhl.direnv"
+            ]
+        }
+    },
+    "remoteUser": "root"
+}
